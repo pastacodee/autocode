@@ -383,8 +383,6 @@ local TargetGears = {
 if getgenv().Chocola_LoaderRunning then return end
 getgenv().Chocola_LoaderRunning = true
 
-local SCRIPT_URL = "https://raw.githubusercontent.com/chocolascript-glitch/script/refs/heads/main/logic.lua"
-
 local queueTeleport = queue_on_teleport or queueonteleport or queueteleport
 if queueTeleport then
     pcall(function()
